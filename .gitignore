@@ -1,0 +1,50 @@
+# OS files
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+
+# Xcode / iOS
+build/
+DerivedData/
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.mode1
+*.mode2
+*.perspective
+*.xcuserstate
+xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+*.xcodeproj/project.xcworkspace/
+.swiftpm/
+
+
+# Android Studio & Gradle
+.gradle/
+**/build/
+**/local.properties
+*.iml
+.idea/
+.kotlin/
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+jdk_local/
+local.properties
+*.apk
+*.aar
+
+
+# Databases / Backup files
+*.sqlite
+*.sqlite-journal
+*.sqlite-shm
+*.sqlite-wal
+*.db
